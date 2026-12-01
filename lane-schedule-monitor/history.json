@@ -1485,7 +1485,7 @@
     "weekday": "Sunday"
   },
   "2026-11-30": {
-    "checked_at": "2026-11-29T13:11:29.244889-08:00",
+    "checked_at": "2026-11-30T19:38:26.407408-08:00",
     "rules": [
       {
         "actual": 0,
@@ -1500,7 +1500,7 @@
     "weekday": "Monday"
   },
   "2026-12-01": {
-    "checked_at": "2026-11-29T13:11:29.244889-08:00",
+    "checked_at": "2026-11-30T19:38:26.407408-08:00",
     "rules": [
       {
         "actual": 2,
@@ -1524,7 +1524,7 @@
     "weekday": "Tuesday"
   },
   "2026-12-02": {
-    "checked_at": "2026-11-29T13:11:29.244889-08:00",
+    "checked_at": "2026-11-30T19:38:26.407408-08:00",
     "rules": [
       {
         "actual": 2,
@@ -1539,7 +1539,7 @@
     "weekday": "Wednesday"
   },
   "2026-12-03": {
-    "checked_at": "2026-11-29T13:11:29.244889-08:00",
+    "checked_at": "2026-11-30T19:38:26.407408-08:00",
     "rules": [
       {
         "actual": 2,
@@ -1596,10 +1596,10 @@
     "weekday": "Saturday"
   },
   "2026-12-06": {
-    "checked_at": "2026-10-08T02:39:16.256051+00:00",
+    "checked_at": "2026-11-30T19:38:26.407408-08:00",
     "rules": [
       {
-        "actual": 2,
+        "actual": 0,
         "end_time": "12:00",
         "expected": 1,
         "label": null,
@@ -1608,7 +1608,7 @@
         "start_time": "11:00"
       },
       {
-        "actual": 2,
+        "actual": 0,
         "end_time": "13:00",
         "expected": 1,
         "label": null,
@@ -1617,11 +1617,11 @@
         "start_time": "12:00"
       },
       {
-        "actual": 2,
+        "actual": 0,
         "end_time": "14:00",
         "expected": 2,
         "label": null,
-        "ok": true,
+        "ok": false,
         "pool": "main",
         "start_time": "13:00"
       },
@@ -1644,11 +1644,11 @@
         "start_time": "19:00"
       },
       {
-        "actual": 1,
+        "actual": 0,
         "end_time": "21:00",
         "expected": 1,
         "label": null,
-        "ok": true,
+        "ok": false,
         "pool": "main",
         "start_time": "20:00"
       }
